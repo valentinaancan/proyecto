@@ -1,0 +1,52 @@
+main {
+    font-family: "momo trust display", sans-serif;
+}
+
+.card {
+    width: 250px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    max-width: 800px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.agreguealcarrito {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+
+}
+
+.bnt {
+    width: 100%;
+    border-radius: 5%;
+    padding: 11px;
+    background-color: red;
+    color: white;
+    border: 0;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 1em;
+}
+
+.texto-precio {
+    color: red;
+    display: flex;
+    align-items: center;
+}
+
+.texto-descuento {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.texto-impu {
+    font-size: 1.8em;
+    font-weight: 600;
+}

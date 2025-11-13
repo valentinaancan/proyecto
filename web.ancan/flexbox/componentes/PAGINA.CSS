@@ -1,0 +1,31 @@
+main{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ height: 100vh;
+ justify-content: space-evenly; 
+ 
+}
+
+
+body {
+    background-image: url(../componentes/asset/WhatsApp\ Image\ 2025-11-12\ at\ 15.11.45.jpeg);
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+.titulo-1{ 
+ background-color:rgb(12, 137, 255);
+ margin: 16px;
+ max-width: 850px;
+}
+
+.explicacion-talleres p{
+    background-color:#689EE8;
+    padding: 50px;
+}
+
+.btn{
+    background-color: seagreen;
+}
